@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Abdullah | Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav">
+      <a href="#home" class="brand" aria-label="Go to home">
+        <span class="brand-mark">A</span>
+        <span>Abdullah</span>
+      </a>
+
+      <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <div class="nav-links">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section id="home" class="hero section">
+      <div class="hero-copy">
+        <p class="eyebrow">Frontend Developer</p>
+        <h1>I build responsive web experiences that feel clear, fast, and memorable.</h1>
+        <p class="hero-text">
+          I design and develop clean interfaces for personal brands, startups, and digital products using HTML, CSS, JavaScript, and a strong eye for detail.
+        </p>
+        <div class="hero-actions">
+          <a href="#projects" class="btn primary">View Projects</a>
+          <a href="#contact" class="btn secondary">Hire Me</a>
+        </div>
+      </div>
+
+      <div class="hero-visual" aria-label="Portfolio portrait artwork">
+        <img src="assets/hero-portrait.png" alt="Abstract developer portrait">
+        <div class="stat-card">
+          <strong>18+</strong>
+          <span>Projects completed</span>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="section about">
+      <div>
+        <p class="eyebrow">About Me</p>
+        <h2>Thoughtful design, practical code, and websites people can actually use.</h2>
+      </div>
+      <p>
+        I turn ideas into polished digital experiences, from landing pages and portfolios to dashboards and small business websites. My process focuses on structure, performance, accessibility, and responsive layouts that look good on every screen.
+      </p>
+    </section>
+
+    <section id="skills" class="section">
+      <div class="section-heading">
+        <p class="eyebrow">Skills</p>
+        <h2>Tools I use to bring websites to life.</h2>
+      </div>
+
+      <div class="skills-grid">
+        <article>
+          <span>01</span>
+          <h3>HTML</h3>
+          <p>Semantic, accessible page structure that search engines and people can understand.</p>
+        </article>
+        <article>
+          <span>02</span>
+          <h3>CSS</h3>
+          <p>Responsive layouts, clean visual systems, animations, and modern component styling.</p>
+        </article>
+        <article>
+          <span>03</span>
+          <h3>JavaScript</h3>
+          <p>Interactive menus, filters, sliders, form feedback, and dynamic interface behavior.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="projects" class="section">
+      <div class="section-heading">
+        <p class="eyebrow">Selected Work</p>
+        <h2>Recent projects.</h2>
+      </div>
+
+      <div class="project-grid">
+        <article class="project-card">
+          <div class="project-preview shop"></div>
+          <div class="project-content">
+            <p>Ecommerce</p>
+            <h3>Modern Storefront</h3>
+            <span>Responsive product pages, cart interactions, and clean checkout flow.</span>
+          </div>
+        </article>
+        <article class="project-card">
+          <div class="project-preview studio"></div>
+          <div class="project-content">
+            <p>Agency</p>
+            <h3>Creative Studio Site</h3>
+            <span>A sharp brand website with portfolio sections and smooth scrolling.</span>
+          </div>
+        </article>
+        <article class="project-card">
+          <div class="project-preview dash"></div>
+          <div class="project-content">
+            <p>Dashboard</p>
+            <h3>Analytics Interface</h3>
+            <span>Data-focused cards, readable tables, and mobile-friendly summaries.</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="contact" class="section contact">
+      <div>
+        <p class="eyebrow">Contact</p>
+        <h2>Have a project in mind?</h2>
+        <p>Send a message and I will get back to you soon.</p>
+      </div>
+
+      <form class="contact-form">
+        <label>
+          Name
+          <input type="text" name="name" placeholder="Your name" required>
+        </label>
+        <label>
+          Email
+          <input type="email" name="email" placeholder="you@example.com" required>
+        </label>
+        <label>
+          Message
+          <textarea name="message" rows="4" placeholder="Tell me about your project" required></textarea>
+        </label>
+        <button type="submit" class="btn primary">Send Message</button>
+        <p class="form-status" role="status"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>© <span id="year"></span> Abdullah. All rights reserved.</p>
+    <div>
+      <a href="https://github.com/" target="_blank" rel="noreferrer">GitHub</a>
+      <a href="https://www.linkedin.com/" target="_blank" rel="noreferrer">LinkedIn</a>
+      <a href="mailto:hello@example.com">Email</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
